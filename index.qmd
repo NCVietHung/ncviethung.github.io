@@ -50,13 +50,22 @@ BA in International Relations | March 2020
 ### {{< fa star >}} **Peer-Reviewed Articles**
 :::
 
+**Nguyen Cao, Viet Hung**, Phan Xuan Dung, and Richard Turcsanyi. 2026. ["Examining Vietnamese Attitudes Towards China: Moving Beyond 'Anti-China' Framing."](https://bookshop.iseas.edu.sg/publication/8048) *Contemporary Southeast Asia* 48 (3): 406–46.
+
+::: {.callout-note collapse="true" appearance="simple"}
+
+## Abstract
+
+This article examines Vietnamese public attitudes towards China using a quota-sampled online survey conducted in August–September 2022. We show that these attitudes are structured across four substantive domains, with demographic and regional variation operating differently within each. Respondents express considerable concern about China’s security and foreign-policy behaviour while holding more favourable views of Chinese technology, trade and certain forms of cultural contact. Nationalism and patriotism do not predict the overall favourability, but domain-level regressions reveal that nationalism pulls in two directions at once, partly cancelling out in the aggregate score, though this pattern may also partly reflect response-style effects. Our findings suggest that relying on a single overall score to characterize Vietnamese attitudes towards China risks obscuring substantively important variation.
+:::
+
 Kudo, Yasuki, and **Nguyen Cao, Viet Hung**. 2025. [“Does the US Really Embolden Its Allies? Evidence from a Survey Experiment in Japan.”](https://doi.org/10.1177/00220027251360557) *Journal of Conflict Resolution* 70 (4): 613-638.
 
 ::: {.callout-note collapse="true" appearance="simple"}
 
 ## Abstract
 
-Abstract: Do patrons’ signals of security commitments embolden junior partners? The literature on military alliances suggests that this might be the case: supportive gestures by patrons could motivate junior partners to adopt more aggressive postures in their own disputes than they would without such support. While the theoretical logic is compelling when considering states as unitary actors, it is less clear if this logic applies to the domestic public that may have differing interests from leaders. To complement this gap, we conducted a survey experiment in Japan, a close US ally with a territorial dispute with China, to explore the impact of US presidential signals on public support for adopting aggressive policies towards China. We find that US signals increase the credibility of US military intervention in territorial disputes; however no evidence of an emboldenment effect is found—public support for escalatory policies does not increase accordingly. Additionally, we find that US signals do not encourage the public to punish leaders backing down after announcing aggressive policies. These findings challenge the conventional understanding of an important effect of alliance politics.
+Do patrons’ signals of security commitments embolden junior partners? The literature on military alliances suggests that this might be the case: supportive gestures by patrons could motivate junior partners to adopt more aggressive postures in their own disputes than they would without such support. While the theoretical logic is compelling when considering states as unitary actors, it is less clear if this logic applies to the domestic public that may have differing interests from leaders. To complement this gap, we conducted a survey experiment in Japan, a close US ally with a territorial dispute with China, to explore the impact of US presidential signals on public support for adopting aggressive policies towards China. We find that US signals increase the credibility of US military intervention in territorial disputes; however no evidence of an emboldenment effect is found—public support for escalatory policies does not increase accordingly. Additionally, we find that US signals do not encourage the public to punish leaders backing down after announcing aggressive policies. These findings challenge the conventional understanding of an important effect of alliance politics.
 :::
 
 **Nguyen Cao, Viet Hung**. 2025. [“To War or Not to War: Backing down after a Fait Accompli in Japan.”](https://doi.org/10.1017/S1468109924000239) *Japanese Journal of Political Science* 26 (1): 44–53.
@@ -91,8 +100,6 @@ Do leaders in democratic states face domestic political costs for abandoning pro
 **Elite-Led Caution: The Elite-Public Gap in Attitudes Toward China and the United States in Southeast Asia‡**
 
 **Whose claims, whose norm: Vietnam, the Philippines, and great-power territorial violations‡**
-
-**Examining Vietnamese attitudes toward China: Moving beyond the 'anti-China' framing‡ (with Phan Xuan Dung and Richard Turscsanyi)**
 
 **How Do States Frame Territorial Indivisibility? A Computational Text Analysis of South China Sea Claims**
 
